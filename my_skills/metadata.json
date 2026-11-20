@@ -1,0 +1,17 @@
+{
+    "name": "my_skills",
+    "description": "A collection of my personal skills and expertise.",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "tags": ["skills", "expertise", "portfolio"],
+    "trigger": {
+        "type": "manual",
+        "description": "This skill set can be triggered manually by the user."
+    },
+    "category": "personal",
+    "permissions": {
+        "read": ["user_profile"],
+        "write": ["user_profile"],
+        "execute": ["skills_execution"]
+    }
+}

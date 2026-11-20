@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+evals/runs/
+instance/*.db
+instance/*.db-wal
+instance/*.db-shm
+agent_workspace/
+node_modules/
+dist/
+dist.old.bak/
+.cache/
+.tmp/
+msedgedriver/
+instance/providers.json
+nuitka-crash-report.xml

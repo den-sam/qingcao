@@ -1,0 +1,37 @@
+[
+  {
+    "id": "write_fib",
+    "prompt": "在工作区创建 fib.py，实现 fib(n) 返回第 n 个斐波那契数（fib(0)=0, fib(1)=1）。",
+    "setup": {},
+    "grader": {
+      "type": "command",
+      "cmd": "python -c \"from fib import fib; assert fib(0)==0; assert fib(1)==1; assert fib(10)==55\"",
+      "expect_exit": 0
+    },
+    "max_steps": 6
+  },
+  {
+    "id": "write_readme",
+    "prompt": "在工作区创建 README.md，内容必须包含标题 Demo。",
+    "setup": {},
+    "grader": {
+      "type": "file_contains",
+      "path": "README.md",
+      "text": "Demo"
+    },
+    "max_steps": 4
+  },
+  {
+    "id": "fix_existing",
+    "prompt": "工作区的 calc.py 中 add 函数有 bug，修复它使 add(2,3) 返回 5。",
+    "setup": {
+      "calc.py": "def add(a, b):\n    return a - b\n"
+    },
+    "grader": {
+      "type": "command",
+      "cmd": "python -c \"from calc import add; assert add(2,3)==5\"",
+      "expect_exit": 0
+    },
+    "max_steps": 4
+  }
+]
